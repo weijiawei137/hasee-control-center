@@ -1,0 +1,5 @@
+.zig-cache/
+*.o
+*.obj
+*.lib
+dist/ClevoEcInfo.dll
