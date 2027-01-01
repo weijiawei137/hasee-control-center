@@ -3,3 +3,4 @@
 *.obj
 *.lib
 dist/ClevoEcInfo.dll
+release/

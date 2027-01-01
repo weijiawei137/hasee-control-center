@@ -7,6 +7,12 @@
 
 ![preview](preview.png)
 
+## 直接下载运行（免编译）
+
+到 [Releases](https://github.com/weijiawei137/hasee-control-center/releases/latest) 下载
+`HaseeControlCenter-v1.0.0-win32.zip`，解压后双击 `ControlCenter.exe` 即可（压缩包已内含
+`ClevoEcInfo.dll` 与 manifest；仍需先装好 NTPort 驱动并以管理员身份运行）。
+
 ## 功能
 
 - **实时状态**：CPU 温度（EC 0x58 · PECI）、CPU 占用率（GetSystemTimes）、两把风扇的当前设定
